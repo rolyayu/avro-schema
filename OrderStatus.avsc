@@ -1,0 +1,7 @@
+{
+  "type": "enum",
+  "name": "OrderStatus",
+  "namespace": "org.rolyayu.orderservice.order",
+  "symbols": ["CREATED","SUCCESS","IN_PROGRESS","REJECTED"],
+  "default": "CREATED"
+}

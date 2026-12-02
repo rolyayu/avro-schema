@@ -6,6 +6,9 @@
     { "name": "id", "type": "string" },
     { "name": "createdAt", "type": "long", "logicalType": "local-timestamp-millis" },
     { "name": "email", "type": "string" },
+    { "name": "status", "type": "OrderStatus",
+      "default": "CREATED"
+    },
     { "name": "goods" , "type": {
       "type": "array",
       "items": {
