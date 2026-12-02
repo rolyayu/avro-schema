@@ -1,0 +1,25 @@
+{
+  "type": "record",
+  "name": "OrderCreatedEvent",
+  "namespace": "org.rolyayu.orderservice.orders",
+  "fields": [
+    { "name": "id", "type": "string" },
+    { "name": "createdAt", "type": "long", "logicalType": "local-timestamp-millis" },
+    { "name": "email", "type": "string" },
+    { "name": "goods" , "type": {
+      "type": "array",
+      "items": {
+        "name": "Good",
+        "type": "record",
+        "fields": [
+          {
+            "name": "goodArt", "type": "string"
+          },
+          {
+            "name": "quantity", "type": "int"
+          }
+        ]
+      }
+    }}
+  ]
+}
