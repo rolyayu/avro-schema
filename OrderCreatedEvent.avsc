@@ -4,9 +4,11 @@
   "namespace": "org.rolyayu.orderservice.orders",
   "fields": [
     { "name": "id", "type": "string" },
-    { "name": "createdAt", "type": "long", "logicalType": "local-timestamp-millis" },
+    { "name": "createdAt", "type": {
+      "type": "long", "logicalType": "local-timestamp-millis"
+    } },
     { "name": "email", "type": "string" },
-    { "name": "status", "type": "OrderStatus",
+    { "name": "status", "type": "string",
       "default": "CREATED"
     },
     { "name": "goods" , "type": {
